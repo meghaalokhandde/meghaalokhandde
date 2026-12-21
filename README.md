@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I'm Megha! 👋
+
+B.Tech Computer Science Graduate | Java Developer
+
+## 👩‍💻 About Me
+
+- B.Tech CSE Graduate (2025)
+- Interested in Software Development
+- Learning and building real-world applications
+
+## 🎓 Education
+
+- B.Tech CSE – SBITM, RGPV Bhopal
 
 <!--
 **meghaalokhandde/meghaalokhandde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

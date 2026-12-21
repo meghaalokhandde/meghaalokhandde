@@ -12,17 +12,24 @@ B.Tech Computer Science Graduate | Java Developer
 
 - B.Tech CSE – SBITM, RGPV Bhopal
 
-<!--
-**meghaalokhandde/meghaalokhandde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Technical Skills
 
-Here are some ideas to get you started:
+- Java, HTML, CSS
+- Spring Boot, React.js
+- MySQL, SQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+
+- SkyRoute AI  https://github.com/meghaalokhandde/SkyRoute-AI
+- SpendWise  https://github.com/meghaalokhandde/SpendWise
+
+## 📜 Certifications
+
+- IBM SQL & Relational Database
+
+## 🎯 Currently Working On
+
+- Improving Java and Spring Boot
+- Building practical projects
+- Learning new technologies

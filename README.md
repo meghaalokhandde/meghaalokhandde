@@ -1,4 +1,5 @@
-#Megha Lokhande
+
+# Megha Lokhande
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer;Building+with+Spring+Boot;Turning+Ideas+into+Applications" />
@@ -83,27 +84,3 @@ SBITM | RGPV Bhopal | 2025
 <p align="center">
   <i>Building something better with every line of code.</i>
 </p>
-
-- B.Tech CSE – SBITM, RGPV Bhopal
-
-## 💻 Technical Skills
-
-- Java, HTML, CSS
-- Spring Boot, React.js
-- MySQL, SQL
-- Git & GitHub
-
-## 🚀 My Projects
-
-- SkyRoute AI  https://github.com/meghaalokhandde/SkyRoute-AI
-- SpendWise  https://github.com/meghaalokhandde/SpendWise
-
-## 📜 Certifications
-
-- IBM SQL & Relational Database
-
-## 🎯 Currently Working On
-
-- Improving Java and Spring Boot
-- Building practical projects
-- Learning new technologies

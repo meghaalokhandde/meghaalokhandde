@@ -1,86 +1,123 @@
+<!-- HEADER -->
+<div align="center">
 
-# Megha Lokhande
+# MEGHA LOKHANDE
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Developer;Building+with+Spring+Boot;Turning+Ideas+into+Applications" />
-</p>
+### SOFTWARE DEVELOPER IN THE MAKING
 
-<p align="center">
-  <i>Learn • Build • Improve</i>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=900&color=8B9CF6&center=true&vCenter=true&width=500&lines=Java+%2B+Spring+Boot;Building+things+that+solve+problems;Learning+by+creating." />
 
----
+<br/>
 
-### ◈ 01 / INTRODUCTION
+`JAVA` &nbsp; `SPRING BOOT` &nbsp; `REACT` &nbsp; `MYSQL`
 
-Hey! I'm Megha, a Computer Science graduate interested in software development.
-
-I enjoy building applications, exploring new technologies and improving my coding skills through practical projects.
-
-- 🎓 B.Tech CSE Graduate — 2025
-- 💻 Focused on Java Development
-- 🌱 Exploring backend development
-- 🎯 Aspiring Software Developer
-
-### ◈ 02 / TECH STACK
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,react,html,css,mysql,git,github,postman,idea" />
-</p>
-
-### ◈ 03 / SELECTED WORK
-
-**✈️ SkyRoute AI**
-
-Flight booking and management platform with customer and admin features.
-
-`Java 17` `Spring Boot` `React` `MySQL`
-
-[View Project →](https://github.com/meghaalokhandde/SkyRoute-AI)
-
-**💰 SpendWise**
-
-Personal finance manager for tracking income, expenses and transactions.
-
-`Java 17` `Spring Boot` `React` `MySQL`
-
-[View Project →](https://github.com/meghaalokhandde/SpendWise)
-
-### ◈ 04 / EDUCATION & CERTIFICATION
-
-**B.Tech — Computer Science Engineering**
-
-SBITM | RGPV Bhopal | 2025
-
-**Certification:** IBM SQL & Relational Database
-
-### ◈ 05 / CURRENTLY EXPLORING
-
-- Advanced Java
-- Spring Boot
-- REST API Development
-- Backend Development
-
-### ◈ 06 / GITHUB INSIGHTS
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meghaalokhandde&show_icons=true&theme=transparent&hide_border=true" height="160" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghaalokhandde&layout=compact&theme=transparent&hide_border=true" height="140" />
-</p>
-
-### ◈ 07 / FIND ME
-
-<p>
-  <a href="https://github.com/meghaalokhandde">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-  <i>Building something better with every line of code.</i>
-</p>
+### THE PERSON BEHIND THE CODE
+
+Not just learning technologies — putting them to use.
+
+I'm a 2025 Computer Science graduate interested in building software applications. I enjoy working with Java, exploring backend development and turning ideas into practical projects.
+
+My current goal is simple: become a better developer with every project I build.
+
+---
+
+### SELECTED WORKS
+
+<table>
+<tr>
+<td width="50%">
+
+**01 / SKYROUTE AI**
+
+✈️
+
+A flight booking and management platform with separate customer and admin functionality.
+
+`Java 17` · `Spring Boot`  
+`React` · `MySQL`
+
+[OPEN PROJECT ↗](https://github.com/meghaalokhandde/SkyRoute-AI)
+
+</td>
+<td width="50%">
+
+**02 / SPENDWISE**
+
+💸
+
+A personal finance application for managing income, expenses and transactions.
+
+`Java 17` · `Spring Boot`  
+`React` · `MySQL`
+
+[OPEN PROJECT ↗](https://github.com/meghaalokhandde/SpendWise)
+
+</td>
+</tr>
+</table>
+
+---
+
+### MY WORKBENCH
+
+| AREA | TOOLS |
+|---|---|
+| Language | Java, SQL |
+| Frontend | HTML, CSS, React |
+| Backend | Spring Boot |
+| Database | MySQL |
+| Development | IntelliJ IDEA, Eclipse |
+| Other | Git, GitHub, Postman |
+
+---
+
+### CURRENTLY IN PROGRESS
+
+- Strengthening Java fundamentals
+- Exploring Spring Boot and REST APIs
+- Improving backend development skills
+- Building practical applications
+
+---
+
+### THE LEARNING PATH
+
+**2025** — B.Tech, Computer Science Engineering  
+SBITM · RGPV Bhopal
+
+**Certification** — IBM SQL & Relational Database
+
+---
+
+### ACTIVITY / GITHUB
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=meghaalokhandde&show_icons=true&hide_border=true&theme=transparent" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghaalokhandde&layout=compact&hide_border=true&theme=transparent" width="48%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=meghaalokhandde&theme=github-compact&hide_border=true" width="95%" />
+
+</div>
+
+---
+
+<div align="center">
+
+### OPEN TO NEW OPPORTUNITIES
+
+Interested in connecting, collaborating and learning.
+
+[GitHub](https://github.com/meghaalokhandde)
+
+<br/>
+
+*Code is a journey. I'm enjoying the process.*
+
+</div>

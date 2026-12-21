@@ -1,10 +1,13 @@
 # Megha Lokhande 👋
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Java+Developer;B.Tech+Computer+Science+Graduate;Building+Real-World+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=2500\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=550\&lines=Java+Developer;B.Tech+Computer+Science+Graduate;Building+Real-World+Applications)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Java+Developer;B.Tech+Computer+Science+Graduate;Building+Real-World+Applications" alt="Typing SVG" />
+</p>
 
-\<p align="center">   \<i>Curious mind. Practical projects. Continuous learning.\</i> \</p>
+<p align="center">
+  <i>Curious mind. Practical projects. Continuous learning.</i>
+</p>
 
----
 
 ## A little about me
 
